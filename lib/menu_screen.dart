@@ -8,25 +8,33 @@ class MenuScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final List<Color> vibrantColors = [
+      Colors.blue,
+      Colors.orange,
+      Colors.purple,
+      Colors.pink,
+      Colors.teal,
+      Colors.red,
+      Colors.green,
+      Colors.amber,
+      Colors.indigo,
+      Colors.deepOrange,
+    ];
+
     return Scaffold(
       appBar: AppBar(
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(bottom: Radius.circular(25)),
         ),
-        backgroundColor: const Color(0xFF1E6AE1),
-        iconTheme: const IconThemeData(color: Color(0xFFEDEFF0), size: 26),
-        actionsIconTheme: const IconThemeData(
-          color: Color(0xFFEDEFF0),
-          size: 24,
-        ),
-        elevation: 6.0,
-        shadowColor: const Color(0xFF010E29).withValues(alpha: 0.45),
-        surfaceTintColor: Colors.transparent,
+        backgroundColor: Colors.black,
+        iconTheme: const IconThemeData(color: Colors.white, size: 26),
+        actionsIconTheme: const IconThemeData(color: Colors.white, size: 24),
+        elevation: 4.0,
         centerTitle: true,
         title: const Text(
           'My Store',
           style: TextStyle(
-            color: Color(0xFFEDEFF0),
+            color: Colors.white,
             fontSize: 22,
             fontWeight: FontWeight.bold,
             letterSpacing: 0.5,
@@ -35,7 +43,17 @@ class MenuScreen extends StatelessWidget {
         leading: IconButton(
           onPressed: () {
             ScaffoldMessenger.of(context)
-                .showSnackBar(const SnackBar(content: Text('Menu Clicked')));
+              ..hideCurrentSnackBar()
+              ..showSnackBar(
+                SnackBar(
+                  content: const Text('Menu Clicked'),
+                  behavior: SnackBarBehavior.floating,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  duration: const Duration(seconds: 2),
+                ),
+              );
           },
           icon: const Icon(Icons.menu),
         ),
@@ -43,9 +61,18 @@ class MenuScreen extends StatelessWidget {
           IconButton(
             icon: const Icon(Icons.search),
             onPressed: () {
-              ScaffoldMessenger.of(
-                context,
-              ).showSnackBar(const SnackBar(content: Text('Search Clicked')));
+              ScaffoldMessenger.of(context)
+                ..hideCurrentSnackBar()
+                ..showSnackBar(
+                  SnackBar(
+                    content: const Text('Search Clicked'),
+                    behavior: SnackBarBehavior.floating,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    duration: const Duration(seconds: 2),
+                  ),
+                );
             },
           ),
           IconButton(
@@ -54,9 +81,18 @@ class MenuScreen extends StatelessWidget {
               child: Icon(Icons.notifications),
             ),
             onPressed: () {
-              ScaffoldMessenger.of(context).showSnackBar(
-                const SnackBar(content: Text('Notifications Clicked')),
-              );
+              ScaffoldMessenger.of(context)
+                ..hideCurrentSnackBar()
+                ..showSnackBar(
+                  SnackBar(
+                    content: const Text('Notifications Clicked'),
+                    behavior: SnackBarBehavior.floating,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    duration: const Duration(seconds: 2),
+                  ),
+                );
             },
           ),
           const SizedBox(width: 16),
@@ -65,15 +101,12 @@ class MenuScreen extends StatelessWidget {
       body: ListView.builder(
         itemCount: item.length,
         itemBuilder: (context, index) {
+          final itemColor = vibrantColors[index % vibrantColors.length];
           return Card(
             elevation: 2,
             margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             child: ListTile(
-              leading: Icon(
-                item[index].icon,
-                color: const Color(0xFF1E6AE1),
-                size: 28,
-              ),
+              leading: Icon(item[index].icon, color: itemColor, size: 28),
               title: Text(
                 item[index].name,
                 style: const TextStyle(
@@ -90,10 +123,10 @@ class MenuScreen extends StatelessWidget {
                   fontSize: 13,
                 ),
               ),
-              trailing: const Icon(
+              trailing: Icon(
                 Icons.arrow_forward_ios,
                 size: 16,
-                color: Colors.black,
+                color: itemColor,
               ),
               onTap: () {
                 Navigator.push(
