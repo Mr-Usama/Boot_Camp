@@ -28,4 +28,4 @@ A feature-rich Flutter application featuring modern UI clones, interactive scree
 ## 🛠️ Tech Stack & Packages
 - **Framework**: Flutter / Dart
 - **Networking**: `http` (`^1.7.0`)
-- **State Management**: Reactive and local state handling
+- **State Management**: Stateful & Stateless Widgets
