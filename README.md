@@ -1,22 +1,31 @@
-# Flutter Boot Camp Project
+# Flutter Boot Camp App
 
-A mobile application developed during the Flutter boot camp, featuring multiple authentication screens, a restaurant menu system, and backend API integration.
+A feature-rich Flutter application featuring modern UI clones, interactive screens, and API integration.
 
-## 🌟 Key Features
+## 🚀 Features Built So Far
 
-### 1. Social & Authentication UI Clones
-- **Snapchat Login**: Designed a modern login interface complete with input fields, social sign-in options ("Continue with Google", "Sign in with passkey"), password recovery links, and device login options.
-- **Instagram Login**: Built an Instagram authentication screen supporting custom local branding and asset images.
+### 1. Snapchat Login UI Clone (`snapchat_login.dart`)
+- **Login Screen UI**: Replicates Snapchat's clean login interface.
+- **Form Fields**: Username/Email and Password inputs with custom styling, borders, and cursor colors.
+- **Action Buttons**: 
+  - Primary Log In button with custom rounded shape and color styling.
+  - "Continue with Google" button with Google logo.
+  - "Sign in with passkey" button.
+- **Links & Options**: "Use phone number instead" and "Forgot your password?" navigation text links.
 
-### 2. Food & Restaurant Catalog
-- **Interactive Menu**: A structured catalog displaying various menu items, descriptions, pricing, and ratings.
-- **Item Details View**: Dedicated detail screens for viewing item information and adding items to a shopping cart.
+### 2. Restaurant / Food Menu & Details (`menu_screen.dart` & `item_details.dart`)
+- **Menu Screen**: Displays a scrollable list of food/menu items complete with icons, titles, prices, and subtitles.
+- **Item Details Screen**: A detail view showing item icons, ratings, item descriptions, and an "Add to Cart" action with feedback notifications.
 
-### 3. Backend & API Integration
-- **Authentication API**: Integrated HTTP POST communication with external authentication endpoints to handle user login securely.
+### 3. Instagram Login Screen (`instagram_login.dart`)
+- **Asset Integration**: Configured with custom local asset images for Instagram branding.
+
+### 4. API Authentication Integration
+- **DummyJSON Auth**: Integrated HTTP POST requests (`https://dummyjson.com/auth/login`) for authenticating users with username and password.
 
 ---
 
-## 🛠️ Built With
-- **Flutter** & **Dart**
-- **HTTP Client**: For REST API integration and data handling
+## 🛠️ Tech Stack & Packages
+- **Framework**: Flutter / Dart
+- **Networking**: `http` (`^1.7.0`)
+- **State Management**: Reactive and local state handling
