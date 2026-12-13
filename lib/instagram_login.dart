@@ -38,29 +38,9 @@ class _InstaLoginState extends State<InstaLogin> {
       return;
     }
     setState(() {
-      emailError = "";
-      passwordError = "";
-      isLoading = false;
+      isLoading = true;
     });
-    isLoading = true;
-    if (emailController.text.isEmpty) {
-      setState(() {
-        emailError = "Must Enter Email";
-        isLoading = false;
-      });
-    } else if (passwordController.text.isEmpty) {
-      setState(() {
-        passwordError = "Must Enter Password";
-        isLoading = false;
-      });
-    } else if (passwordController.text.length < 6) {
-      setState(() {
-        passwordError = "Password must be at least 6 characters long";
-        isLoading = false;
-      });
-    } else {
-      await login(emailController.text, passwordController.text);
-    }
+    await login(emailController.text, passwordController.text);
   }
 
   final emailController = TextEditingController();

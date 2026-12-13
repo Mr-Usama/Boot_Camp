@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:untitled/snapchat_login.dart';
+import 'package:untitled/portfolio_home.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: SnapchatLogin(),
+      home: const PortfolioHomeScreen(),
     );
   }
 }
