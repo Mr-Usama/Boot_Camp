@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:untitled/portfolio_home.dart';
+import 'package:untitled/facebook_signup.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
-      home: const PortfolioHomeScreen(),
+      home: FacebookSignup(),
     );
   }
 }
