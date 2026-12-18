@@ -20,7 +20,10 @@ A feature-rich Flutter application featuring modern UI clones, interactive scree
 ### 4. Instagram Login Screen (`instagram_login.dart`)
 - **Asset Integration**: Configured with custom local asset images for Instagram branding.
 
-### 5. Snapchat Login UI Clone (`snapchat_login.dart`)
+### 5. API Authentication Integration
+- **DummyJSON Auth**: Integrated HTTP POST requests (`https://dummyjson.com/auth/login`) for authenticating users with username and password.
+
+### 6. Snapchat Login UI Clone (`snapchat_login.dart`)
 - **Login Screen UI**: Replicates Snapchat's clean login interface.
 - **Form Fields**: Username/Email and Password inputs with custom styling, borders, and cursor colors.
 - **Action Buttons**: 
@@ -28,9 +31,6 @@ A feature-rich Flutter application featuring modern UI clones, interactive scree
   - "Continue with Google" button with Google logo.
   - "Sign in with passkey" button.
 - **Links & Options**: "Use phone number instead" and "Forgot your password?" navigation text links.
-
-### 6. API Authentication Integration
-- **DummyJSON Auth**: Integrated HTTP POST requests (`https://dummyjson.com/auth/login`) for authenticating users with username and password.
 
 ---
 
