@@ -40,6 +40,7 @@ class PortfolioHomeScreen extends StatelessWidget {
                 style: TextStyle(fontSize: 16, color: Colors.grey),
               ),
               const SizedBox(height: 40),
+              // 1. Restaurant Menu Screen
               ElevatedButton.icon(
                 style: ElevatedButton.styleFrom(
                   padding: const EdgeInsets.symmetric(vertical: 16),
@@ -62,10 +63,11 @@ class PortfolioHomeScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16),
+              // 2. Facebook Signup Screen
               ElevatedButton.icon(
                 style: ElevatedButton.styleFrom(
                   padding: const EdgeInsets.symmetric(vertical: 16),
-                  backgroundColor: Colors.black,
+                  backgroundColor: const Color(0xFF1877F2),
                   foregroundColor: Colors.white,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(16),
@@ -75,17 +77,18 @@ class PortfolioHomeScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const SnapchatLogin(),
+                      builder: (context) => const FacebookSignup(),
                     ),
                   );
                 },
-                icon: const Icon(Icons.login),
+                icon: const Icon(Icons.facebook),
                 label: const Text(
-                  'Snapchat Login Screen',
+                  'Facebook Signup Screen',
                   style: TextStyle(fontSize: 18),
                 ),
               ),
               const SizedBox(height: 16),
+              // 3. Instagram Login Screen
               ElevatedButton.icon(
                 style: ElevatedButton.styleFrom(
                   padding: const EdgeInsets.symmetric(vertical: 16),
@@ -108,10 +111,11 @@ class PortfolioHomeScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16),
+              // 4. Snapchat Login Screen (at end)
               ElevatedButton.icon(
                 style: ElevatedButton.styleFrom(
                   padding: const EdgeInsets.symmetric(vertical: 16),
-                  backgroundColor: const Color(0xFF1877F2),
+                  backgroundColor: Colors.black,
                   foregroundColor: Colors.white,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(16),
@@ -121,13 +125,13 @@ class PortfolioHomeScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const FacebookSignup(),
+                      builder: (context) => const SnapchatLogin(),
                     ),
                   );
                 },
-                icon: const Icon(Icons.facebook),
+                icon: const Icon(Icons.login),
                 label: const Text(
-                  'Facebook Signup Screen',
+                  'Snapchat Login Screen',
                   style: TextStyle(fontSize: 18),
                 ),
               ),
