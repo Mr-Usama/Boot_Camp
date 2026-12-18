@@ -23,6 +23,12 @@ A feature-rich Flutter application featuring modern UI clones, interactive scree
 ### 4. API Authentication Integration
 - **DummyJSON Auth**: Integrated HTTP POST requests (`https://dummyjson.com/auth/login`) for authenticating users with username and password.
 
+### 5. Facebook Signup Screen (`facebook_signup.dart`)
+- **Signup UI**: Replicates Facebook's Meta Account registration flow.
+- **Form Fields & Dropdowns**: First Name, Surname, Date of Birth (Day, Month, Year dropdowns), Gender selection, Email address, Password, and Confirm Password.
+- **Sequential Form Validation**: Strict sequence-wise form validation where each field depends logically on the successful completion of preceding fields.
+- **Interactive Feedback**: Validation messages and success dialog upon account creation.
+
 ---
 
 ## 🛠️ Tech Stack & Packages
